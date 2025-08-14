@@ -7,7 +7,7 @@ const BookbyId = () => {
   const navigation = useNavigate()
     const { id } = useParams()
     const [book,setbook] = useState({})
-    useEffect (()=>{
+    useEffect   (()=>{
 
       const  datahandle= async()=>{
       const res= await getid(id)
